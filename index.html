@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koleksi Project Koding Ziyad - Dokumentasi Lengkap</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1><i class="fas fa-code"></i> Koleksi Project Koding Ziyad</h1>
+            <p class="subtitle">Dokumentasi lengkap project-project keren hasil karya sendiri!</p>
+            <p class="hero-desc">Dari tools bisnis, aplikasi multimedia, sampai AI detection - semua ada di sini</p>
+        </div>
+    </header>
+
+    <nav class="navigation">
+        <div class="container">
+            <ul>
+                <li><a href="#bisnis-otomasi" data-section="bisnis-otomasi"><i class="fas fa-chart-line"></i> Bisnis & Otomasi</a></li>
+                <li><a href="#multimedia" data-section="multimedia"><i class="fas fa-video"></i> Video & Audio</a></li>
+                <li><a href="#deteksi-ai" data-section="deteksi-ai"><i class="fas fa-robot"></i> AI & Computer Vision</a></li>
+                <li><a href="#data-processing" data-section="data-processing"><i class="fas fa-table"></i> Data Processing</a></li>
+                <li><a href="#web-scraping" data-section="web-scraping"><i class="fas fa-spider"></i> Web Scraping</a></li>
+                <li><a href="#akademik" data-section="akademik"><i class="fas fa-graduation-cap"></i> Akademik & Quiz</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Section: Bisnis & Otomasi -->
+        <section id="bisnis-otomasi" class="category-section">
+            <h2><i class="fas fa-chart-line"></i> Bisnis & Otomasi</h2>
+            <p class="category-desc">Tools praktis untuk menjalankan bisnis online dan mempermudah pekerjaan sehari-hari</p>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-chart-bar"></i> Sales Tracker dengan Telegram Bot</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag telegram">Telegram API</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Ceritanya gini nih:</strong> Punya toko online di banyak platform? Ribet kan ngecek sales setiap platform satu-satu? Nah ini dia solusinya! Aplikasi ini bisa nyatet penjualan dari Tiktok, Shopee, sama Landing Page dalam satu tempat.</p>
+
+                        <p><strong>Yang bikin keren:</strong></p>
+                        <ul>
+                            <li>🎯 <strong>Input sales mudah</strong> - Tinggal masukin angka, beres!</li>
+                            <li>📊 <strong>Grafik otomatis</strong> - Langsung keliatan naik turunnya penjualan dengan panah hijau/merah</li>
+                            <li>📱 <strong>Kirim ke Telegram</strong> - Laporan langsung masuk grup Telegram, jadi bisa share ke tim</li>
+                            <li>💾 <strong>Data tersimpan rapi</strong> - Semua tersimpan di Excel, gampang dibuka kapan aja</li>
+                            <li>⚡ <strong>Real-time</strong> - Jam berapa input data langsung kerekam otomatis</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Buka aplikasi, pilih tanggal</li>
+                                <li>Masukin angka penjualan dari masing-masing platform</li>
+                                <li>Klik "Save Data" - data langsung tersimpan!</li>
+                                <li>Klik "Plot Data" - grafik langsung dibuat dan dikirim ke Telegram</li>
+                            </ol>
+                            <p class="tip"><i class="fas fa-lightbulb"></i> <strong>Tips:</strong> Data untuk tanggal yang sama akan di-update otomatis, jadi gak perlu takut duplikat!</p>
+                        </div>
+
+                        <p><strong>File yang dihasilkan:</strong></p>
+                        <ul class="file-list">
+                            <li><span class="file-type csv">CSV</span> sales_data.csv - Data mentah semua penjualan</li>
+                            <li><span class="file-type img">IMG</span> sales_plot.png - Grafik keren yang siap dipresentasi</li>
+                        </ul>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\Project_1_Omset.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\Project_1_Omset.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-camera"></i> Auto Screenshot Website</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag selenium">Selenium</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Buat apa sih ini?</strong> Pernahkan lu butuh screenshot website secara rutin? Atau monitoring tampilan website berubah atau nggak? Ini dia jawabannya! Program ini bisa ambil screenshot website otomatis tanpa perlu buka browser manual.</p>
+
+                        <p><strong>Kenapa keren:</strong></p>
+                        <ul>
+                            <li>🔍 <strong>Headless mode</strong> - Jalan di background, gak ganggu kerja</li>
+                            <li>📸 <strong>Screenshot berkualitas</strong> - Hasil jelas dan tajam</li>
+                            <li>⚡ <strong>Super cepet</strong> - 5 detik udah selesai</li>
+                            <li>🎯 <strong>Bisa ke website apapun</strong> - Tinggal ganti URL-nya aja</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Edit URL di line 17 sesuai website yang mau di-screenshot</li>
+                                <li>Pastikan ChromeDriver udah di download dan pathnya benar</li>
+                                <li>Jalankan program - tunggu 5 detik</li>
+                                <li>Screenshot udah jadi dengan nama "screenshot.png"</li>
+                            </ol>
+                        </div>
+
+                        <p><strong>File yang dihasilkan:</strong></p>
+                        <ul class="file-list">
+                            <li><span class="file-type img">IMG</span> screenshot.png - Hasil screenshot website</li>
+                        </ul>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\Project_2_Otomasi.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\Project_2_Otomasi.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Data Processing -->
+        <section id="data-processing" class="category-section">
+            <h2><i class="fas fa-table"></i> Data Processing & Excel Tools</h2>
+            <p class="category-desc">Kumpulan tools untuk mengolah data Excel dengan mudah dan cepat</p>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-layer-group"></i> Excel Merger - Gabung Banyak File</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag excel">Excel</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Masalahnya apa?</strong> Punya puluhan file Excel yang perlu digabung jadi satu? Manual copy-paste bakal makan waktu berjam-jam! Makanya dibuatlah tools ini.</p>
+
+                        <p><strong>Keunggulannya:</strong></p>
+                        <ul>
+                            <li>📚 <strong>Gabung banyak file sekaligus</strong> - Gak cuma 2 file, bisa puluhan!</li>
+                            <li>🔧 <strong>Auto remove header duplikat</strong> - Header cuma di file pertama aja</li>
+                            <li>📋 <strong>Preview file yang dipilih</strong> - Bisa lihat file mana aja yang bakal digabung</li>
+                            <li>💾 <strong>Simpan dimana aja</strong> - Pilih sendiri mau disimpan di folder mana</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Klik "Browse" untuk pilih file-file Excel yang mau digabung</li>
+                                <li>File yang dipilih akan muncul di list - bisa pilih banyak sekaligus</li>
+                                <li>Klik "Save As" untuk pilih lokasi dan nama file hasil</li>
+                                <li>Tunggu proses - file gabungan langsung jadi!</li>
+                            </ol>
+                        </div>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\Project_3_FileUnion.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\Project_3_FileUnion.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-scissors"></i> Bank Splitter - Pisah Data per Bank</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag banking">Banking</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Fungsinya buat apa?</strong> Lu punya data transaksi campur-campur dari berbagai bank? Butuh dipisah per bank buat laporan? Tools ini otomatis pisah data berdasarkan nama bank di kolom "Akun Tujuan".</p>
+
+                        <p><strong>Bank yang didukung:</strong></p>
+                        <ul>
+                            <li>🏦 Bank Mandiri → file Mandiri.xlsx</li>
+                            <li>🔵 Bank BCA → file BCA.xlsx</li>
+                            <li>🕌 Bank BSI → file BSI.xlsx</li>
+                            <li>🟢 Bank BRI → file BRI.xlsx</li>
+                            <li>🔶 Bank BNI → file BNI.xlsx</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Siapkan file Excel dengan kolom "Akun Tujuan"</li>
+                                <li>Pilih file Excel yang mau dipisah</li>
+                                <li>Pilih folder output untuk nyimpan hasil</li>
+                                <li>Klik "Split File" - langsung jadi 5 file terpisah!</li>
+                            </ol>
+                        </div>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\Project_5_SpiliterLP.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\Project_5_SpiliterLP.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-phone-alt"></i> Phone Number Converter</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag whatsapp">WhatsApp</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Kenapa perlu ini?</strong> Buat WhatsApp Business atau marketing, nomor HP harus format internasional (62xxx). Daripada edit manual satu-satu, tools ini otomatis convert nomor yang mulai dari 0 atau 8 jadi format 62.</p>
+
+                        <p><strong>Contoh konversi:</strong></p>
+                        <ul>
+                            <li>📱 0812345678 → 62812345678</li>
+                            <li>📱 812345678 → 62812345678</li>
+                            <li>✅ 62812345678 → tetap 62812345678</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Pastikan Excel punya kolom "Telepon"</li>
+                                <li>Klik "Buka File Excel"</li>
+                                <li>Program otomatis convert dan minta save lokasi baru</li>
+                                <li>File hasil udah siap buat WhatsApp Business!</li>
+                            </ol>
+                        </div>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\Project_6_MbaNissa.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\Project_6_MbaNissa.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-shipping-fast"></i> JNT Export Generator</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag shipping">Shipping</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Ini buat apa sih?</strong> Punya toko online dan sering kirim paket via JNT? Format Excel buat upload ke sistem JNT ribet banget kan? Tools ini otomatis convert data orderan jadi format yang bisa langsung diupload ke JNT!</p>
+
+                        <p><strong>Data yang diconvert:</strong></p>
+                        <ul>
+                            <li>📦 <strong>Data pengirim</strong> - Otomatis diisi "Cepatmembaca.net" dari Solo</li>
+                            <li>👤 <strong>Data penerima</strong> - Dari kolom Nama, Telepon, Alamat, Kecamatan</li>
+                            <li>📋 <strong>Detail barang</strong> - Dari Order ID dan Nama Produk</li>
+                            <li>💰 <strong>Nilai barang</strong> - Dari kolom Total</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Siapkan Excel dengan kolom: Nama Depan, Telepon (Alamat), Kecamatan, Alamat, Order Id, Total, Nama Produk</li>
+                                <li>Klik "Open Excel File"</li>
+                                <li>Klik "Process and Save"</li>
+                                <li>File hasil udah format JNT, tinggal upload ke sistem mereka!</li>
+                            </ol>
+                        </div>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\JntExport.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\JntExport.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Multimedia -->
+        <section id="multimedia" class="category-section">
+            <h2><i class="fas fa-video"></i> Video & Audio Processing</h2>
+            <p class="category-desc">Tools canggih untuk edit video otomatis dan konversi format</p>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-cut"></i> Video Splitter Pintar by Audio</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag ffmpeg">FFmpeg</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Ini revolusioner banget!</strong> Pernah gak sih lu punya video panjang terus pengen dipotong otomatis di bagian yang hening? Misalnya video ceramah, presentasi, atau podcast. Tools ini pakai AI audio detection buat potong video otomatis!</p>
+
+                        <p><strong>Cara kerjanya gimana?</strong></p>
+                        <ul>
+                            <li>🔊 <strong>Deteksi bagian hening</strong> - Program analisa audio, cari bagian yang senyap</li>
+                            <li>✂️ <strong>Potong otomatis</strong> - Video dipotong di setiap jeda hening</li>
+                            <li>⚙️ <strong>Setting bisa diatur</strong> - Tingkat sensitivitas dan durasi hening bisa disesuaikan</li>
+                            <li>📁 <strong>Hasil rapi</strong> - Semua potongan disimpan dengan nama clip_1.mp4, clip_2.mp4, dst</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Pilih video input (MP4/MOV)</li>
+                                <li>Pilih folder output</li>
+                                <li>Atur Silence Threshold (-50 dB default) - semakin kecil semakin sensitif</li>
+                                <li>Atur Min Silence Length (1000ms default) - berapa lama hening minimal</li>
+                                <li>Klik "Start Processing" - duduk manis, tools bekerja!</li>
+                            </ol>
+                            <p class="tip"><i class="fas fa-lightbulb"></i> <strong>Tips:</strong> Untuk video dengan background noise, naikin threshold jadi -40. Untuk video bersih, bisa turun ke -60.</p>
+                        </div>
+
+                        <p><strong>File yang dihasilkan:</strong></p>
+                        <ul class="file-list">
+                            <li><span class="file-type video">MP4</span> clip_1.mp4, clip_2.mp4, clip_3.mp4, ... (sesuai jumlah potongan)</li>
+                        </ul>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\Project_7_MovieSplitter.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\Project_7_MovieSplitter.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-exchange-alt"></i> MOV to MP4 Converter</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag ffmpeg">FFmpeg</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Masalahnya simpel tapi mengganggu:</strong> Punya video .MOV dari iPhone/Mac tapi butuh format .MP4 buat upload atau sharing? Manual convert ribet, tools ini bikin gampang!</p>
+
+                        <p><strong>Kenapa pilih tools ini:</strong></p>
+                        <ul>
+                            <li>⚡ <strong>Cepet banget</strong> - Pakai FFmpeg yang memang juaranya konversi video</li>
+                            <li>📱 <strong>GUI simpel</strong> - Gak perlu hafal command line</li>
+                            <li>🎯 <strong>Kualitas terjaga</strong> - Video hasil tetap jernih</li>
+                            <li>📂 <strong>Pilih lokasi output</strong> - Bebas mau disimpen dimana</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Pastikan FFmpeg udah terinstall di C:/ffmpeg/bin/</li>
+                                <li>Klik "Browse" untuk pilih file .MOV</li>
+                                <li>Klik "Browse" untuk pilih lokasi dan nama file .MP4</li>
+                                <li>Klik "Convert" - tunggu sampai selesai</li>
+                            </ol>
+                        </div>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\Project_9_ConvertMoVtoMP4.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\Project_9_ConvertMoVtoMP4.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-record-vinyl"></i> Screen Recorder + Video Player</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag selenium">Selenium</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Use case yang unik nih:</strong> Misalnya lu mau record video dari platform yang gak bisa di-download (kayak webinar, course online, dll). Tools ini buka website otomatis, play video, terus record layar!</p>
+
+                        <p><strong>Fitur andalan:</strong></p>
+                        <ul>
+                            <li>🌐 <strong>Auto buka website</strong> - Selenium otomatis navigasi ke URL</li>
+                            <li>▶️ <strong>Auto play video</strong> - Detect element video dan play otomatis</li>
+                            <li>🎬 <strong>Record desktop</strong> - Pakai FFmpeg record whole desktop</li>
+                            <li>⏱️ <strong>Durasi bisa diatur</strong> - Set berapa lama mau direcord</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Edit URL di line 15 sesuai video yang mau direcord</li>
+                                <li>Edit durasi record di line 37 (format: 00:00:30 untuk 30 detik)</li>
+                                <li>Pastikan ChromeDriver dan FFmpeg udah terinstall</li>
+                                <li>Run program - browser otomatis buka dan record dimulai</li>
+                            </ol>
+                            <p class="warning"><i class="fas fa-exclamation-triangle"></i> <strong>Catatan:</strong> Pastikan respect copyright dan terms of service platform yang direcord ya!</p>
+                        </div>
+
+                        <p><strong>File yang dihasilkan:</strong></p>
+                        <ul class="file-list">
+                            <li><span class="file-type video">MP4</span> recorded_video.mp4 - Hasil recording layar</li>
+                        </ul>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\downloadVid.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\downloadVid.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: AI & Computer Vision -->
+        <section id="deteksi-ai" class="category-section">
+            <h2><i class="fas fa-robot"></i> AI & Computer Vision</h2>
+            <p class="category-desc">Project AI keren untuk deteksi wajah dan analisis data dengan algoritma canggih</p>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-smile"></i> Face Detection - Evolution Series</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag ai">OpenCV</span>
+                        <span class="tech-tag telegram">Telegram</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Ini seri evolution face detection:</strong> Dari versi basic sampai yang canggih ada Telegram bot! Perfect buat monitoring kehadiran, attendance system, atau research computer vision.</p>
+
+                        <div class="version-tabs">
+                            <h4>🔢 Versi Available:</h4>
+                            <ul class="version-list">
+                                <li><strong>GUI_Smile.py</strong> - Versi dasar, cuma detect dan hitung waktu</li>
+                                <li><strong>GUI_SmileV2.py</strong> - Tambah input nama dan sesi</li>
+                                <li><strong>GUI_SmileV3.py</strong> - Plus save report ke file .txt</li>
+                                <li><strong>GUI_SmileV5.py</strong> - Terintegrasi dengan Telegram bot!</li>
+                                <li><strong>GUI_SmileV6.py</strong> - Versi GUI + Telegram (paling recommended)</li>
+                            </ul>
+                        </div>
+
+                        <p><strong>Fitur yang ada di semua versi:</strong></p>
+                        <ul>
+                            <li>👤 <strong>Real-time face detection</strong> - Langsung detect wajah dari webcam</li>
+                            <li>⏱️ <strong>Time tracking</strong> - Hitung berapa lama wajah terdeteksi</li>
+                            <li>📊 <strong>Percentage calculation</strong> - Persentase kehadiran dari total waktu</li>
+                            <li>📋 <strong>Detailed report</strong> - Waktu mulai, selesai, total deteksi</li>
+                        </ul>
+
+                        <p><strong>Fitur khusus versi V6 (yang paling canggih):</strong></p>
+                        <ul>
+                            <li>📱 <strong>Telegram integration</strong> - Report langsung dikirim ke grup Telegram</li>
+                            <li>🖥️ <strong>GUI input</strong> - Input nama dan sesi lewat interface</li>
+                            <li>🎯 <strong>Better accuracy</strong> - Tuning parameter untuk hasil lebih akurat</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai (Versi V6):</h4>
+                            <ol>
+                                <li>Download file haarcascade_frontalface_default.xml</li>
+                                <li>Pastikan webcam/kamera laptop berfungsi</li>
+                                <li>Run program - muncul GUI input</li>
+                                <li>Isi nama dan sesi, klik "Mulai Program"</li>
+                                <li>Kamera otomatis nyala - posisikan wajah di frame</li>
+                                <li>Tekan 'q' untuk stop - report otomatis kirim ke Telegram</li>
+                            </ol>
+                        </div>
+
+                        <p><strong>File yang dihasilkan (V3 ke atas):</strong></p>
+                        <ul class="file-list">
+                            <li><span class="file-type txt">TXT</span> [nama]_[sesi]_[tanggal].txt - Report detail attendance</li>
+                        </ul>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File (Pilih versi yang diinginkan):</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\GUI_SmileV6.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\GUI_SmileV6.py')">
+                                    <i class="fas fa-copy"></i> V6 (Recommended)
+                                </button>
+                            </div>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\GUI_SmileV5.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\GUI_SmileV5.py')">
+                                    <i class="fas fa-copy"></i> V5 (Console)
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-chart-area"></i> Kalman Filter Simulation</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag math">Mathematics</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Ini advanced banget nih!</strong> Kalman Filter itu algoritma matematika yang dipake di GPS, robot, pesawat, bahkan Tesla! Tools ini bikin simulasi Kalman Filter buat tracking objek bergerak dengan data yang noisy.</p>
+
+                        <p><strong>Apa sih Kalman Filter itu?</strong></p>
+                        <ul>
+                            <li>🎯 <strong>Predictive algorithm</strong> - Prediksi posisi objek bergerak</li>
+                            <li>🔧 <strong>Noise filtering</strong> - Hilangkan noise dari sensor data</li>
+                            <li>📊 <strong>Real-time tracking</strong> - Update prediksi setiap saat</li>
+                            <li>🚗 <strong>Used in:</strong> GPS navigation, autonomous cars, drones</li>
+                        </ul>
+
+                        <p><strong>Yang dianalisa di simulasi ini:</strong></p>
+                        <ul>
+                            <li>📈 <strong>RMSE (Root Mean Square Error)</strong> - Seberapa akurat prediksinya</li>
+                            <li>📏 <strong>MAE (Mean Absolute Error)</strong> - Rata-rata kesalahan</li>
+                            <li>⏱️ <strong>Convergence time</strong> - Berapa lama sampai stabil</li>
+                            <li>🎯 <strong>Stability</strong> - Seberapa konsisten hasilnya</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Run program - akan muncul beberapa window grafik</li>
+                                <li>Ada 6 test case berbeda dengan parameter beda-beda</li>
+                                <li>Grafik menunjukkan: true position (hijau), noisy data (merah), filtered result (biru)</li>
+                                <li>Lihat tabel perbandingan performa di akhir</li>
+                            </ol>
+                            <p class="tip"><i class="fas fa-lightbulb"></i> <strong>Fun fact:</strong> Parameter Q (process noise) dan R (measurement noise) sangat ngaruh ke performa!</p>
+                        </div>
+
+                        <p><strong>File yang dihasilkan:</strong></p>
+                        <ul class="file-list">
+                            <li><span class="file-type pdf">PDF</span> kalman_filter_results.pdf - Grafik dan analisis lengkap</li>
+                        </ul>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\kalmanFilter.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\kalmanFilter.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Web Scraping -->
+        <section id="web-scraping" class="category-section">
+            <h2><i class="fas fa-spider"></i> Web Scraping & Data Collection</h2>
+            <p class="category-desc">Tools untuk ambil data dari marketplace dan website secara otomatis</p>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-shopping-cart"></i> Marketplace Order Analyzer</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag ecommerce">E-commerce</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Buat seller online nih:</strong> Punya banyak data orderan tapi bingung yang mana aja yang canceled vs completed? Tools ini otomatis hitung dan analisa status orderan dari file Excel!</p>
+
+                        <p><strong>Yang dianalisa:</strong></p>
+                        <ul>
+                            <li>❌ <strong>Canceled orders</strong> - Berapa order yang dibatalin</li>
+                            <li>✅ <strong>Completed orders</strong> - Berapa order yang sukses</li>
+                            <li>🔄 <strong>Auto remove duplicates</strong> - Order ID duplikat otomatis dihapus</li>
+                            <li>📊 <strong>Quick summary</strong> - Langsung muncul popup hasilnya</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Pastikan Excel punya kolom "Order ID" dan "Order Status"</li>
+                                <li>Klik "Open Excel File"</li>
+                                <li>Tunggu proses - hasil langsung muncul di popup</li>
+                            </ol>
+                        </div>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\Project_12_MbaAlfiCancelConfirm.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\Project_12_MbaAlfiCancelConfirm.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-chart-pie"></i> Lazada Revenue Analyzer</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag lazada">Lazada</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Khusus buat seller Lazada:</strong> Lu download report sales dari Lazada tapi formatnya berantakan? Tools ini gabungin multiple file dan bikin summary revenue per produk!</p>
+
+                        <p><strong>Fitur canggihnya:</strong></p>
+                        <ul>
+                            <li>📈 <strong>Revenue consolidation</strong> - Gabung pendapatan dari multiple file</li>
+                            <li>📦 <strong>Unit sold tracking</strong> - Total unit terjual per produk</li>
+                            <li>🧹 <strong>Data cleaning</strong> - Handle format angka yang aneh dari Lazada</li>
+                            <li>📊 <strong>Product summary</strong> - Group by nama produk dengan total pendapatan</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Download multiple report sales dari Lazada Seller Center</li>
+                                <li>Klik "Pilih File" - bisa pilih banyak file sekaligus</li>
+                                <li>Klik "Proses" - program gabung dan hitung otomatis</li>
+                                <li>Simpan hasil summary ke file Excel baru</li>
+                            </ol>
+                            <p class="tip"><i class="fas fa-lightbulb"></i> <strong>Tips:</strong> Pastikan semua file punya kolom "Nama Produk", "Pendapatan", "Unit Terjual"</p>
+                        </div>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\Project_20_LazadaMbaAlfi.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\Project_20_LazadaMbaAlfi.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Akademik -->
+        <section id="akademik" class="category-section">
+            <h2><i class="fas fa-graduation-cap"></i> Akademik & Educational Tools</h2>
+            <p class="category-desc">Tools untuk keperluan sekolah, kuliah, dan pembelajaran</p>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-question-circle"></i> Quiz Generator Pro</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag education">Education</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Buat guru, dosen, atau tutor:</strong> Capek bikin soal quiz manual? Tools ini generate soal otomatis dari bank soal yang udah disiapkan. Tinggal pilih kategori dan jumlah soal!</p>
+
+                        <p><strong>Features yang bikin hidup mudah:</strong></p>
+                        <ul>
+                            <li>🎯 <strong>Multiple categories</strong> - Greeting, Vocabulary, Math, etc</li>
+                            <li>🎲 <strong>Random selection</strong> - Soal dipilih acak dari bank soal</li>
+                            <li>📝 <strong>Custom quiz title</strong> - Bisa kasih judul dan kelas</li>
+                            <li>📋 <strong>Ready to print</strong> - Format siap print atau copy-paste</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Isi Title quiz dan Class</li>
+                                <li>Pilih Category (Greeting/Vocabulary)</li>
+                                <li>Klik "Generate Question"</li>
+                                <li>Soal muncul di text area - copy sesuai kebutuhan</li>
+                            </ol>
+                            <p class="tip"><i class="fas fa-lightbulb"></i> <strong>Customize:</strong> Edit file Aa_question_generator.py untuk tambah bank soal sendiri!</p>
+                        </div>
+
+                        <p><strong>File yang dihasilkan:</strong></p>
+                        <ul class="file-list">
+                            <li><span class="file-type json">JSON</span> generated_questions.json - Bank soal yang tersimpan</li>
+                            <li><span class="file-type doc">DOC</span> Quiz hasil generate (various formats)</li>
+                        </ul>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\Aa_quiz_gui.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\Aa_quiz_gui.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-chart-line"></i> PowerPoint Report Generator</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag powerpoint">PowerPoint</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Buat yang sering bikin laporan:</strong> Punya data Excel tapi males bikin slide PowerPoint manual? Tools ini otomatis convert data jadi presentasi lengkap dengan chart!</p>
+
+                        <p><strong>Yang auto-generated:</strong></p>
+                        <ul>
+                            <li>📊 <strong>Bar charts</strong> - Case Category 1 & 2, Tipe Member, Domisili</li>
+                            <li>📋 <strong>Data summary</strong> - Assign To count dalam bentuk text</li>
+                            <li>📈 <strong>Filtered analysis</strong> - Detail khusus untuk kategori 'Complain'</li>
+                            <li>🎨 <strong>Professional layout</strong> - Template PowerPoint yang rapi</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Pastikan Excel punya kolom: Case Cattegory 1, Case Cattegory 2, Assign To, Tipe Member, Domisili, Created time</li>
+                                <li>Run program - akan muncul GUI</li>
+                                <li>Browse pilih file Excel</li>
+                                <li>Isi Start Date dan End Date (format: DD/MM/YYYY)</li>
+                                <li>Klik Submit - tunggu, presentation.pptx langsung jadi!</li>
+                            </ol>
+                        </div>
+
+                        <p><strong>File yang dihasilkan:</strong></p>
+                        <ul class="file-list">
+                            <li><span class="file-type ppt">PPTX</span> presentation.pptx - Presentasi lengkap siap pakai</li>
+                            <li><span class="file-type img">PNG</span> case_category_1.png, case_category_2.png, dll - Chart images</li>
+                        </ul>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\Project_10_Laporan Notion.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\Project_10_Laporan Notion.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3><i class="fas fa-calculator"></i> Statistical Calculator</h3>
+                        <span class="tech-tag python">Python</span>
+                        <span class="tech-tag statistics">Statistics</span>
+                    </div>
+                    <div class="project-content">
+                        <p><strong>Buat mahasiswa statistik/penelitian:</strong> Butuh hitung p-value dan z-score tapi males buka SPSS? Tools simpel ini bisa hitung statistical metrics yang sering dipake!</p>
+
+                        <p><strong>Statistical functions available:</strong></p>
+                        <ul>
+                            <li>📊 <strong>P-value calculation</strong> - Untuk hypothesis testing</li>
+                            <li>📈 <strong>Z-score analysis</strong> - Standard deviation calculation</li>
+                            <li>🎯 <strong>Confidence intervals</strong> - Statistical ranges</li>
+                            <li>📋 <strong>Detailed report</strong> - Step-by-step calculation</li>
+                        </ul>
+
+                        <div class="usage-guide">
+                            <h4><i class="fas fa-play-circle"></i> Cara Pakai:</h4>
+                            <ol>
+                                <li>Input data atau parameter yang dibutuhkan</li>
+                                <li>Pilih jenis test statistik</li>
+                                <li>Program otomatis hitung dan tampilkan hasil</li>
+                            </ol>
+                        </div>
+
+                        <div class="copy-section">
+                            <p><strong>📁 Lokasi File:</strong></p>
+                            <div class="code-block">
+                                <code>C:\Users\ASUS\Documents\ZiyadBooksProp\folder\pValueZscore.py</code>
+                                <button class="copy-btn" onclick="copyToClipboard('C:\\Users\\ASUS\\Documents\\ZiyadBooksProp\\folder\\pValueZscore.py')">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Reference Section -->
+        <section class="quick-reference">
+            <h2><i class="fas fa-bookmark"></i> Quick Reference</h2>
+            <div class="reference-grid">
+                <div class="reference-card">
+                    <h3><i class="fas fa-rocket"></i> Getting Started</h3>
+                    <ul>
+                        <li>Pastikan Python 3.7+ terinstall</li>
+                        <li>Install dependencies: pandas, tkinter, opencv-python, requests</li>
+                        <li>Download ChromeDriver dan FFmpeg jika diperlukan</li>
+                        <li>Copy path file dari dokumentasi ini</li>
+                    </ul>
+                </div>
+                <div class="reference-card">
+                    <h3><i class="fas fa-question-circle"></i> Common Issues</h3>
+                    <ul>
+                        <li><strong>Module not found:</strong> pip install [nama-module]</li>
+                        <li><strong>Path error:</strong> Ganti backslash (\) dengan forward slash (/)</li>
+                        <li><strong>Permission denied:</strong> Run as administrator</li>
+                        <li><strong>GUI not showing:</strong> Pastikan tkinter terinstall</li>
+                    </ul>
+                </div>
+                <div class="reference-card">
+                    <h3><i class="fas fa-heart"></i> Project Highlights</h3>
+                    <ul>
+                        <li>🏆 <strong>Most Advanced:</strong> Face Detection V6 with Telegram</li>
+                        <li>🎯 <strong>Most Practical:</strong> Sales Tracker + JNT Export</li>
+                        <li>🤖 <strong>Most Technical:</strong> Kalman Filter Simulation</li>
+                        <li>⚡ <strong>Most Time-Saving:</strong> Video Splitter by Audio</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>🎉 <strong>Total Projects:</strong> 25+ tools yang siap pakai!</p>
+            <p>💡 <strong>Dibuat dengan</strong> Python, OpenCV, Pandas, dan berbagai library keren lainnya</p>
+            <p>🚀 <strong>Open for customization</strong> - Semua code bisa dimodif sesuai kebutuhan!</p>
+            <p class="footer-note">Dokumentasi ini dibuat dengan bahasa sehari-hari biar mudah dipahami siapa aja 😊</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
